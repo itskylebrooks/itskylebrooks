@@ -36,6 +36,7 @@ Other            7 hrs 38 mins         ⣿⣿⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 * ✅ [**Haku**](https://github.com/itskylebrooks/haku) – A calm day-first planner that merges tasks and events into one “activity,” with Day/Week/Board views, Inbox/Later, and local-first PWA support.
 * 🌐 [**Worven**](https://github.com/itskylebrooks/worven) – Translation tool that goes beyond word-for-word output: grammar metadata, pronunciation, usage examples, and LLM-powered paragraph translation with alternatives. BYOK, browser-native, no backend.
 * 📚 [**Lectum**](https://github.com/itskylebrooks/lectum) – A focused reading companion for tracking current, next, and finished books, with thoughtful stats, quick capture flows, and local-first ownership of your library.
+* ✍️ [**Quire**](https://github.com/itskylebrooks/quire) – A calm place to share photos and writing with your friends, and with everyone when you want to: essays and photo posts, Public or Friends, a feed in the order people shared, no ads and no AI. Live at [quire.blog](https://quire.blog).
 
 ## 📬 Links
 
