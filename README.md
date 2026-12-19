@@ -30,7 +30,6 @@ Other            7 hrs 38 mins         ⣿⣿⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 
 ## 📂 Featured Projects
-* 🔗 [**Personal Website**](https://github.com/itskylebrooks/portfolio) – Dark-only portfolio with tasteful motion, strong a11y, and a lean React codebase.
 * 🧭 [**Ritus**](https://github.com/itskylebrooks/ritus) – Minimalist habit tracker focused on frictionless daily check-ins, clean charts, and gentle gamification.
 * 🥋 [**Enso**](https://github.com/itskylebrooks/enso) – An Aikido knowledge base: searchable techniques, exam guides, and a contributor flow that turns feedback into GitHub issues + clean JSON.
 * ✅ [**Haku**](https://github.com/itskylebrooks/haku) – A calm day-first planner that merges tasks and events into one “activity,” with Day/Week/Board views, Inbox/Later, and local-first PWA support.
